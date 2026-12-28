@@ -1,0 +1,13 @@
+{
+  "name": "tutorlink-browser-verification",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated browser verification tools; not an application dependency",
+  "scripts": {
+    "test": "node verify-browser.cjs",
+    "capture:portfolio": "node capture-portfolio.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}
